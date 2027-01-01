@@ -149,29 +149,6 @@ I build custom tools, game hacks, and educational malware PoCs to test system in
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<!-- التواصل (في النهاية) -->
-<h2 style="color: #C6ECE3;">Let's Connect 🚀</h2>
-
-I’m open to technical collaboration, security research, open-source work, and game dev projects.
-
-<div align="center">
-
-<a href="https://github.com/epicmajid">
-  <img src="https://img.shields.io/badge/GitHub-epicmajid-C6ECE3?style=for-the-badge&logo=github&logoColor=C6ECE3&labelColor=262626" />
-</a>
-
-<a href="https://instagram.com/idrownedmyfish67">
-  <img src="https://img.shields.io/badge/Instagram-idrownedmyfish67-C6ECE3?style=for-the-badge&logo=instagram&logoColor=C6ECE3&labelColor=262626" />
-</a>
-
-<a href="https://tiktok.com/@idrownedmyfish67">
-  <img src="https://img.shields.io/badge/TikTok-idrownedmyfish67-C6ECE3?style=for-the-badge&logo=tiktok&logoColor=C6ECE3&labelColor=262626" />
-</a>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
 <!-- عداد الزوار في النهاية -->
 <div align="center">
 
